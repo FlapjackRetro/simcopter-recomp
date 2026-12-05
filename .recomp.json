@@ -1,0 +1,18 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "SimCopter",
+  "wikidata": "Q2142212",
+  "system": "PC (Windows)",
+  "type": "recomp",
+  "original": { "region": "USA", "revision": "1.0.1.4" },
+  "project": "SimCopter Recompiled",
+  "status": "playable",
+  "targets": ["Windows"],
+  "toolchain": "Pcrecomp",
+  "approach": "Static recompilation of the Win32 binary to C",
+  "maintainers": [{ "name": "FlapjackRetro", "link": "https://github.com/FlapjackRetro" }],
+  "help": [
+    "Playtesting and checking for obvious faults."
+  ],
+  "notes": "Tested with 1x, 2x, and 3x scalars, boots and runs the first few levels with no obvious problems. Runs on Windows x64. Built on pcrecomp. Bring your own data files."
+}
